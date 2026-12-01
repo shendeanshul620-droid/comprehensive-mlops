@@ -5,7 +5,7 @@ isort
 flake8
 Black
 scikit-learn
-catboost
+#catboost
 xgboost
 black[jupyter]
 # -e .
